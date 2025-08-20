@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "AirConnect_dev",
+      "package_name": "com.airconnect.dev",
+      "sha256_cert_fingerprints": [
+        "31:30:29:09:20:DA:E8:22:DC:8F:49:9D:18:89:82:9B:DB:4F:FA:B6:44:8A:B4:A5:3B:AF:C4:93:67:D8:A6:DA"
+      ]
+    }
+  }
+]
